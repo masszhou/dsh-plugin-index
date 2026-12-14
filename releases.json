@@ -1,0 +1,30 @@
+[
+  {
+    "repository": "dsh-zhiliang-style",
+    "commit": "4ceb1cc4431a174b85cbb51c68e5e61d47c4a451"
+  },
+  {
+    "repository": "dsh-context-customized",
+    "commit": "1c039531e0aab5c6714832101034a5528c8367fd",
+    "title": {
+      "zh": "上下文（定制版）",
+      "en": "Context (customized)",
+      "de": "Kontext (angepasst)",
+      "es": "Contexto (personalizado)",
+      "fr": "Contexte (personnalisé)",
+      "ja": "コンテキスト（カスタム版）",
+      "pt": "Contexto (personalizado)",
+      "ru": "Контекст (модификация)"
+    },
+    "description": {
+      "zh": "查看上下文构成、用量趋势和子代理活动。此分支移除了广告、余额查询和 npm 更新检查。",
+      "en": "Inspect context usage, trends and subagent activity. This fork removes ads, balance queries and npm update checks.",
+      "de": "Kontextnutzung, Trends und Subagenten im Blick. Ohne Werbung, Guthabenabfragen oder npm-Updateprüfungen.",
+      "es": "Consulta el uso del contexto, las tendencias y la actividad de subagentes. Sin anuncios, consultas de saldo ni comprobaciones de actualizaciones de npm.",
+      "fr": "Suivez le contexte, son évolution et les sous-agents. Sans publicité, consultation du solde ni recherche de mises à jour npm.",
+      "ja": "コンテキストの使用状況、推移、サブエージェントの活動を確認できます。広告、残高照会、npm 更新チェックを削除した版です。",
+      "pt": "Veja o uso do contexto, as tendências e a atividade dos subagentes. Sem anúncios, consultas de saldo ou verificações de atualização do npm.",
+      "ru": "Использование контекста, динамика и активность субагентов. Без рекламы, запросов баланса и проверки обновлений npm."
+    }
+  }
+]
