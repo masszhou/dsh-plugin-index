@@ -32,7 +32,7 @@ test('DSH accepts the index and resolves compatible pinned installs', { skip: !c
   const { parseMarketIndex, marketInstallTarget } = await load('util/plugin-market-index')
   const { evaluatePluginCompatibility } = await load('boot/app-boot')
   const { pinnedGitOrigin } = await load('boot/plugin-manager')
-  const parsed = parseMarketIndex(index, 'git+https://github.com/masszhou/dsh-plugin-mono.git')
+  const parsed = parseMarketIndex(index, 'git+https://github.com/masszhou/dsh-plugin-index.git')
   for (const plugin of parsed.plugins) {
     const [target] = plugin.versions
     const { spec } = marketInstallTarget(plugin.name, target)
