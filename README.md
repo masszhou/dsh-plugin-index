@@ -1,10 +1,10 @@
-# 志良的 DSH 插件索引
+# Zhiliang 的 DSH 插件索引
 
 在 DSH Web 注册一次，即可从「发现」安装和更新以下插件。两个插件保留各自的源码、版本和发布历史。
 
 | 插件卡片 | DSH 包名 | Git 安装来源 |
 | --- | --- | --- |
-| 志良写作风格 | `dsh-zhiliang-style` | [Style 的发布提交](https://github.com/masszhou/dsh-zhiliang-style) |
+| Zhiliang写作风格 | `dsh-zhiliang-style` | [Style 的发布提交](https://github.com/masszhou/dsh-zhiliang-style) |
 | 上下文（定制版） | `dsh-context` | [Context 的预编译分支](https://github.com/masszhou/dsh-context-customized/tree/distribution) |
 
 ## 注册和切换
