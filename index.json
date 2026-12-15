@@ -76,6 +76,36 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-favorite-artifacts",
+      "title": {
+        "en": "Favorite artifacts",
+        "zh": "产物收藏"
+      },
+      "description": {
+        "en": "Star files, search across workspaces and export. HTML entries autosave your input and keep filled copies on update. Single and ZIP exports include saved input.",
+        "zh": "在预览栏收藏文件，跨工作区搜索和导出。HTML 自动保存填写内容，更新时保留已填写的旧版。单份和 ZIP 导出均包含填写内容。"
+      },
+      "homepage": "https://github.com/masszhou/dsh-favorite-artifacts",
+      "repository": {
+        "url": "https://github.com/masszhou/dsh-favorite-artifacts"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cGF0aCBkPSJNMTggNi44IDIxLjYgMTQgMjkuNiAxNS4yIDIzLjggMjAuOCAyNS4yIDI4LjcgMTggMjUgMTAuOCAyOC43IDEyLjIgMjAuOCA2LjQgMTUuMiAxNC40IDE0WiIgZmlsbD0iI2VkYWMzOCIgc3Ryb2tlPSIjZDU4YjIzIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4=",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1797294160,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/masszhou/dsh-favorite-artifacts.git",
+            "commit": "1166a025ee2e471b3a86c60db8ede9a1896dfa50"
+          },
+          "engines": {
+            "dsh": "^0.2.3-alpha.2"
+          }
+        }
+      ]
     }
   ]
 }

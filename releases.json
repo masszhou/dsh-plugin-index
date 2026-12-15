@@ -26,5 +26,9 @@
       "pt": "Veja o uso do contexto, as tendências e a atividade dos subagentes. Sem anúncios, consultas de saldo ou verificações de atualização do npm.",
       "ru": "Использование контекста, динамика и активность субагентов. Без рекламы, запросов баланса и проверки обновлений npm."
     }
+  },
+  {
+    "repository": "dsh-favorite-artifacts",
+    "commit": "1166a025ee2e471b3a86c60db8ede9a1896dfa50"
   }
 ]

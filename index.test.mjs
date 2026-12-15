@@ -14,7 +14,7 @@ test('each plugin has a single exact Git target matching the release list', () =
   assert.equal(index.plugins.length, pins.length)
   const names = new Set(index.plugins.map(plugin => plugin.name))
   assert.equal(names.size, pins.length)
-  for (const name of ['dsh-zhiliang-style', 'dsh-context']) assert.ok(names.has(name))
+  for (const name of ['dsh-zhiliang-style', 'dsh-context', 'dsh-favorite-artifacts']) assert.ok(names.has(name))
   for (const [i, plugin] of index.plugins.entries()) {
     const { repository, commit } = pins[i]
     assert.match(commit, /^[a-f0-9]{40}$/)
