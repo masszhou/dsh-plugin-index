@@ -7,6 +7,7 @@
 | Zhiliang写作风格 | `dsh-zhiliang-style` | [Style 的发布提交](https://github.com/masszhou/dsh-zhiliang-style) |
 | 上下文（定制版） | `dsh-context` | [Context 的预编译分支](https://github.com/masszhou/dsh-context-customized/tree/distribution) |
 | 产物收藏 | `dsh-favorite-artifacts` | [Favorite artifacts 的预编译分支](https://github.com/masszhou/dsh-favorite-artifacts/tree/distribution) |
+| Claude 独立审阅 | `dsh-claude-review` | [独立审阅的发布分支](https://github.com/masszhou/dsh-independent-review/tree/distribution) |
 
 ## 注册和切换
 
@@ -24,11 +25,17 @@
 
 后续在「发现」刷新索引。DSH 对同一 Git 仓库及目录的固定提交安装提供更高版本的「更新」入口。已是最新版时不会显示该按钮。按 DSH 提示重启。若从本地链接切换后仍加载旧内容，重启 DSH Host 再验证。
 
+### Claude 独立审阅
+
+- 已注册本索引时直接刷新，选择「Claude 独立审阅」，核对包名 `dsh-claude-review` 和仓库 `masszhou/dsh-independent-review`。首次上架的 2.1.1 适配 DSH `0.2.3-alpha.2`。后续兼容范围以卡片所列版本为准。
+- 从本地目录、`link:`、tgz 或非固定提交的 Git 地址迁移时，先结束审阅，备份配置和审阅记录。确认卡片可见后移除旧安装，再从「发现」安装并启用，保持 `runsRoot` 路径不变。已从同一仓库根目录固定完整 SHA 安装的较低版本可直接更新。
+- 按提示重启，在新主会话核对 `claude_review`、`job_output` 和 `job_kill`。需要 Full access、可用的 Claude 模型路由及受支持的隔离后端。模型请求会发送相关内容并可能计费。大型或高风险代码任务默认审阅一轮，最多三轮。详见[运行条件与配置](https://github.com/masszhou/dsh-independent-review#运行条件和配置)。
+
 ## 维护索引
 
 [releases.json](./releases.json) 记录各插件的发布提交和可选的本地化展示文案。[index.json](./index.json) 由脚本生成，只列每个插件的最新发布版本。DSH 从默认分支读取它。仅推送源码不会触发更新。
 
-1. 先在插件仓库提高版本号、通过测试并推送。Style 使用包含新版插件文件的提交。Context 和 Favorite artifacts 使用各自 `distribution` 分支的预编译提交。保持仓库、包名和包目录稳定。
+1. 先在插件仓库提高版本号、通过测试并推送。Style 使用包含新版插件文件的提交。Context、Favorite artifacts 和 Claude 独立审阅使用各自 `distribution` 分支的发布提交。保持仓库、包名和包目录稳定。
 2. 将各插件仓库和本仓库放在同一父目录，确保插件仓库已获取目标提交。把完整 SHA 填入 `releases.json`。
 3. 在本仓库用 Node.js 24 或更新版本执行以下命令，检查差异后一起提交并推送发布清单和索引。
 
@@ -40,6 +47,10 @@ git diff -- releases.json index.json
 ```
 
 设置 `DSH_CHECKOUT` 指向已构建的 DSH 仓库，再运行 `node --test`，可额外验证原生解析、兼容性及安装地址。生成器直接读取 Git 对象，不依赖插件工作目录所处的分支。
+
+### 发布 Claude 独立审阅
+
+先按[源码仓库的发布说明](https://github.com/masszhou/dsh-independent-review#发布到统一索引)运行 `npm run distribution`，核对并推送安装包。索引使用 `dsh-independent-review` 的 `distribution` 提交，安装目录保持仓库根目录，包名保持 `dsh-claude-review`。发布包保留运行依赖和 `scripts/usage.mjs`，去除 npm 脚本。更新索引后，用 DSH 原生测试确认来源和版本兼容性。
 
 ### 发布 Context 预编译包
 
