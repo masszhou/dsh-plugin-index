@@ -124,12 +124,12 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMyNTM1NGEiLz48cGF0aCBkPSJNMzIgOSA1MCAxNnYxNGMwIDEyLTkgMjEtMTggMjUtOS00LTE4LTEzLTE4LTI1VjE2WiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzJkNWJiIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJtMjYgMjUtNyA3IDcgN20xMi0xNCA3IDctNyA3bS00LTE3LTQgMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=",
       "versions": [
         {
-          "version": "2.1.1",
-          "publishTimestamp": 1797431968,
+          "version": "2.1.2",
+          "publishTimestamp": 1797444576,
           "source": {
             "type": "git",
             "url": "https://github.com/masszhou/dsh-independent-review.git",
-            "commit": "ddb5fd2ff873221b4cb1c09a146365d9fb8ccbfa"
+            "commit": "576c6bd645c79072d5a9c6f9121157fbc373114d"
           },
           "engines": {
             "dsh": "=0.2.3-alpha.2"
