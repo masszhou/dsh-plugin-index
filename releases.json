@@ -34,5 +34,9 @@
   {
     "repository": "dsh-independent-review",
     "commit": "576c6bd645c79072d5a9c6f9121157fbc373114d"
+  },
+  {
+    "repository": "dsh-session-report",
+    "commit": "cd09107fe4f7072ea1c3397e90312e7e222fc1d5"
   }
 ]
