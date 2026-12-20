@@ -94,15 +94,15 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cGF0aCBkPSJNMTggNi44IDIxLjYgMTQgMjkuNiAxNS4yIDIzLjggMjAuOCAyNS4yIDI4LjcgMTggMjUgMTAuOCAyOC43IDEyLjIgMjAuOCA2LjQgMTUuMiAxNC40IDE0WiIgZmlsbD0iI2VkYWMzOCIgc3Ryb2tlPSIjZDU4YjIzIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4=",
       "versions": [
         {
-          "version": "0.4.0",
-          "publishTimestamp": 1797462209,
+          "version": "0.4.1",
+          "publishTimestamp": 1797785254,
           "source": {
             "type": "git",
             "url": "https://github.com/masszhou/dsh-favorite-artifacts.git",
-            "commit": "03c083184f3ffc3dfbab2e97ec6b66c269bb35d2"
+            "commit": "c50dc0fe90a08d8fef68a4a35d8dcd2de8fab56b"
           },
           "engines": {
-            "dsh": "^0.2.3-alpha.2"
+            "dsh": "^0.2.3-alpha.2 || =0.3.0-rc.4"
           }
         }
       ]
