@@ -154,12 +154,12 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cGF0aCBkPSJNMjYgMTBhMTEgMTEgMCAxIDAgMi41IDExIiBmaWxsPSJub25lIiBzdHJva2U9IiMzOTc3Y2EiIHN0cm9rZS13aWR0aD0iMi43IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTEgMTloM2wyLjgtNi41IDMuMSAxMSAyLjQtNi4ySDI2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTk4ODciIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIyNiIgY3k9IjEwIiByPSIzIiBmaWxsPSIjMTk5ODg3Ii8+Cjwvc3ZnPg==",
       "versions": [
         {
-          "version": "0.3.3",
-          "publishTimestamp": 1798285569,
+          "version": "0.4.0",
+          "publishTimestamp": 1798288163,
           "source": {
             "type": "git",
             "url": "https://github.com/masszhou/dsh-session-report.git",
-            "commit": "0c58f3dca0374308a1f5b961deb37a56d5e6f6fa"
+            "commit": "98dfe4d4892fa69c78be70705e863e3506429f6a"
           },
           "engines": {
             "dsh": "^0.2.3-alpha.2 || =0.3.0-rc.4"
