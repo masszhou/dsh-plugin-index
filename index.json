@@ -144,8 +144,8 @@
         "zh": "会话报告"
       },
       "description": {
-        "en": "Report for isolated DSH Runtime Cells. Shows unredacted command and network excerpts. Updates a conclusion and topic chart from the previous briefing and turn excerpts. Existing summaries seed the first briefing. Charges may apply. Strongly discouraged on a direct host.",
-        "zh": "Report 面向隔离的 DSH Runtime Cell。命令和联网摘录不脱敏，简报按轮更新一句结论和主题进展图，默认用工作模型读取上版简报和本轮摘录，旧摘要合并初始化，可能计费。强烈不建议在宿主机直接运行的 DSH 中使用。"
+        "en": "Report for isolated DSH Runtime Cells. Shows unredacted command and network excerpts. Updates a conclusion and topic chart from the previous briefing and turn excerpts. Historical updates require confirmation. Charges may apply. Strongly discouraged on a direct host.",
+        "zh": "Report 面向隔离的 DSH Runtime Cell。命令和联网摘录不脱敏，简报按轮更新一句结论和主题进展图，默认用工作模型读取上版简报和本轮摘录，历史内容更新需确认，可能计费。强烈不建议在宿主机直接运行的 DSH 中使用。"
       },
       "homepage": "https://github.com/masszhou/dsh-session-report",
       "repository": {
@@ -154,12 +154,12 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cGF0aCBkPSJNMjYgMTBhMTEgMTEgMCAxIDAgMi41IDExIiBmaWxsPSJub25lIiBzdHJva2U9IiMzOTc3Y2EiIHN0cm9rZS13aWR0aD0iMi43IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTEgMTloM2wyLjgtNi41IDMuMSAxMSAyLjQtNi4ySDI2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTk4ODciIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIyNiIgY3k9IjEwIiByPSIzIiBmaWxsPSIjMTk5ODg3Ii8+Cjwvc3ZnPg==",
       "versions": [
         {
-          "version": "0.4.1",
-          "publishTimestamp": 1798290628,
+          "version": "0.4.2",
+          "publishTimestamp": 1798292758,
           "source": {
             "type": "git",
             "url": "https://github.com/masszhou/dsh-session-report.git",
-            "commit": "65c7362011b6c78a20a917cc9aa484cde5ed9d57"
+            "commit": "8f38f2ab315036c76f2d22d827ad6cd905cd81e6"
           },
           "engines": {
             "dsh": "^0.2.3-alpha.2 || =0.3.0-rc.4"
