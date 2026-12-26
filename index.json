@@ -144,8 +144,8 @@
         "zh": "会话报告"
       },
       "description": {
-        "en": "Open Report beside Statistics for a turn timeline, usage, outputs, failures and network evidence. Preview selected excerpts before sending them to a model for a private, locally saved retrospective. Tool logs are not a network monitor.",
-        "zh": "在统计旁的“Report”查看各轮消耗、产出、失败和联网证据。先预览会话摘录，再决定是否发送至所选模型。历次回顾独立保存在本机。工具日志不等于完整网络监控。"
+        "en": "Report for isolated DSH Runtime Cells. Shows unredacted command and network excerpts. Automatically sends turn excerpts to the working model and stores summaries locally. Charges may apply. Strongly discouraged on a direct host.",
+        "zh": "Report 面向隔离的 DSH Runtime Cell。命令和联网摘录不脱敏，默认用工作模型自动总结并在本机归档，可能计费。强烈不建议在宿主机直接运行的 DSH 中使用。"
       },
       "homepage": "https://github.com/masszhou/dsh-session-report",
       "repository": {
@@ -154,12 +154,12 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cGF0aCBkPSJNMjYgMTBhMTEgMTEgMCAxIDAgMi41IDExIiBmaWxsPSJub25lIiBzdHJva2U9IiMzOTc3Y2EiIHN0cm9rZS13aWR0aD0iMi43IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTEgMTloM2wyLjgtNi41IDMuMSAxMSAyLjQtNi4ySDI2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTk4ODciIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIyNiIgY3k9IjEwIiByPSIzIiBmaWxsPSIjMTk5ODg3Ii8+Cjwvc3ZnPg==",
       "versions": [
         {
-          "version": "0.1.4",
-          "publishTimestamp": 1797785973,
+          "version": "0.2.0",
+          "publishTimestamp": 1798247159,
           "source": {
             "type": "git",
             "url": "https://github.com/masszhou/dsh-session-report.git",
-            "commit": "24ee90a0d34e0ac44c2abb155e62b7718b9d60db"
+            "commit": "b9ca83bbabf7f1b7b5858465c2df88f3d02e12d0"
           },
           "engines": {
             "dsh": "^0.2.3-alpha.2 || =0.3.0-rc.4"
