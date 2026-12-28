@@ -29,7 +29,7 @@
 
 ### 任务委托
 
-在「发现」刷新并安装「任务委托」。插件提供 `handoff_submit` 和 `handoff_status`。还需在 Mac 安装独立服务，并为容器挂载专用发件箱和只读收件箱。默认只处理随请求提供的文字，内容将发送给模型并可能计费。请勿发送秘密或个人资料。详见[接入和权限说明](https://github.com/masszhou/dsh-agent-mail/blob/main/SETUP.md)。
+在「发现」刷新并安装「任务委托」。插件提供 `handoff_probe` 测连通性、`handoff_submit` 发委托、`handoff_status` 取回答案。还需在 Mac 安装独立服务，并为容器挂载专用发件箱和只读收件箱。默认只处理随请求提供的文字，内容将发送给模型并可能计费。请勿发送秘密或个人资料。详见[接入和权限说明](https://github.com/masszhou/dsh-agent-mail/blob/main/SETUP.md)。
 
 ### 会话报告
 
