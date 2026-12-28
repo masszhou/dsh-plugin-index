@@ -29,9 +29,11 @@
 
 ### 任务委托
 
-在「发现」更新「任务委托」到 0.8.0。已有信箱挂载可沿用。Mac 端需单独[安装或升级](https://github.com/masszhou/dsh-agent-mail/blob/main/SETUP.md)，并为项目[开通长期授权](https://github.com/masszhou/dsh-agent-mail/blob/main/GRANTS.md)。新信箱默认只处理文字。
+在「发现」更新「任务委托」。保留原有信箱挂载。Mac 端需单独[安装或升级](https://github.com/masszhou/dsh-agent-mail/blob/main/SETUP.md)，并为项目[开通长期授权](https://github.com/masszhou/dsh-agent-mail/blob/main/GRANTS.md)。新信箱默认只处理文字。
 
-在空闲时按提示重启 DSH。新会话只用 `handoff_probe` 查看协议 4 和 `grants`。DSH 遇到容器权限边界时，可以自主交给 Host Codex 实测、按需补测，在原会话自动收取证据。日常委托无需预设具体任务，`plans` 可以为空。长期授权限本机离线环境。切勿发送凭据或个人资料。
+在空闲时按提示重启 DSH。新会话只用 `handoff_probe` 查看能力。两端均为 0.9 系列时应返回协议 5。日常委托检查 `grants`，无需预设具体任务，`plans` 可以为空。
+
+DSH 遇到容器权限边界时，可以把目标交给 Host Codex，在原会话自动收取和复核证据。`host-cli` 可按授权从 Git 取源并执行，`staging=true` 支持临时部署，公网预览还需 `remote=true` 和独立服务商授权。切勿在任务中传递凭据或个人资料。
 
 ### 会话报告
 
