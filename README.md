@@ -9,6 +9,7 @@
 | 产物收藏 | `dsh-favorite-artifacts` | [Favorite artifacts 的预编译分支](https://github.com/masszhou/dsh-favorite-artifacts/tree/distribution) |
 | Claude 独立审阅 | `dsh-claude-review` | [独立审阅的发布分支](https://github.com/masszhou/dsh-independent-review/tree/distribution) |
 | 会话报告 | `dsh-session-report` | [SessionReport 的发布提交](https://github.com/masszhou/dsh-session-report) |
+| 任务委托 | `dsh-agent-mail` | [Agent Mail 的发布提交](https://github.com/masszhou/dsh-agent-mail) |
 
 ## 注册和切换
 
@@ -25,6 +26,10 @@
 6. 若产物收藏来自本地链接，先在插件设置里记下数据库路径并备份收藏库。确认「发现」中有「产物收藏」后，移除本地安装，再从索引安装并启用。不要删除数据库目录。重新打开插件设置，核对实际路径与原设置一致。
 
 后续在「发现」刷新索引。DSH 对同一 Git 仓库及目录的固定提交安装提供更高版本的「更新」入口。已是最新版时不会显示该按钮。按 DSH 提示重启。若从本地链接切换后仍加载旧内容，重启 DSH Host 再验证。
+
+### 任务委托
+
+在「发现」刷新并安装「任务委托」。插件提供 `handoff_submit` 和 `handoff_status`。还需在 Mac 安装独立服务，并为容器挂载专用发件箱和只读收件箱。默认只处理随请求提供的文字，内容将发送给模型并可能计费。请勿发送秘密或个人资料。详见[接入和权限说明](https://github.com/masszhou/dsh-agent-mail/blob/main/SETUP.md)。
 
 ### 会话报告
 
@@ -44,7 +49,7 @@
 
 [releases.json](./releases.json) 记录各插件的发布提交和可选的本地化展示文案。[index.json](./index.json) 由脚本生成，只列每个插件的最新发布版本。DSH 从默认分支读取它。仅推送源码不会触发更新。
 
-1. 先在插件仓库提高版本号、通过测试并推送。Style 和 SessionReport 使用包含新版插件文件、无需构建脚本的主分支提交。Context、Favorite artifacts 和 Claude 独立审阅使用各自 `distribution` 分支的发布提交。保持仓库、包名和包目录稳定。
+1. 先在插件仓库提高版本号、通过测试并推送。Style、SessionReport 和 Agent Mail 使用包含新版插件文件、无需构建脚本的主分支提交。Context、Favorite artifacts 和 Claude 独立审阅使用各自 `distribution` 分支的发布提交。保持仓库、包名和包目录稳定。
 2. 将各插件仓库和本仓库放在同一父目录，确保插件仓库已获取目标提交。把完整 SHA 填入 `releases.json`。
 3. 在本仓库用 Node.js 24 或更新版本执行以下命令，检查差异后一起提交并推送发布清单和索引。
 

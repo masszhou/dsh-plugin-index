@@ -166,6 +166,36 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-agent-mail",
+      "title": {
+        "en": "Agent Mail",
+        "zh": "任务委托"
+      },
+      "description": {
+        "en": "Delegate tasks through a mounted mailbox and collect answers in the originating session. The Host controls permissions.",
+        "zh": "将任务和上下文交给 Mac，完成后通知原会话。执行权限由 Host 控制。需要专用信箱挂载。"
+      },
+      "homepage": "https://github.com/masszhou/dsh-agent-mail",
+      "repository": {
+        "url": "https://github.com/masszhou/dsh-agent-mail"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMjU4NTMiLz48cGF0aCBkPSJNMTAgMTloNDR2MjhIMTB6TTEwIDE5bDIyIDE3IDIyLTE3IiBzdHJva2U9IndoaXRlIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1798418312,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/masszhou/dsh-agent-mail.git",
+            "commit": "3ee9d6b19499457d2eeea9b8f58045943263879a"
+          },
+          "engines": {
+            "dsh": "=0.3.0-rc.4"
+          }
+        }
+      ]
     }
   ]
 }
