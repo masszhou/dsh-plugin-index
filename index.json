@@ -174,8 +174,8 @@
         "zh": "任务委托"
       },
       "description": {
-        "en": "Delegate at the Cell boundary. The Host controls project grants. Collect evidence and follow-up questions in the original session. Requires mailbox mounts. Text only by default.",
-        "zh": "DSH 遇到容器边界时自主委托 Host，自动收取证据并按需补测。需要信箱挂载。Host 按项目授权，默认仅处理文字。"
+        "en": "Check Host grants, delegate work beyond the Cell and verify results in the original session. The Host can authorize Git inputs, execution reports and isolated deployments by project. Requires mailbox mounts. Text only by default.",
+        "zh": "DSH 先检查 Host 授权，在容器能力不足时自动委托任务，回到原会话核验结果。Host 可按项目允许 Git 取源、执行报告和隔离部署。需要信箱挂载，默认仅处理文字。"
       },
       "homepage": "https://github.com/masszhou/dsh-agent-mail",
       "repository": {
@@ -184,12 +184,12 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMjU4NTMiLz48cGF0aCBkPSJNMTAgMTloNDR2MjhIMTB6TTEwIDE5bDIyIDE3IDIyLTE3IiBzdHJva2U9IndoaXRlIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=",
       "versions": [
         {
-          "version": "0.8.0",
-          "publishTimestamp": 1798473395,
+          "version": "0.9.0",
+          "publishTimestamp": 1798479115,
           "source": {
             "type": "git",
             "url": "https://github.com/masszhou/dsh-agent-mail.git",
-            "commit": "a10013216b3d82647871a16dbb9a9d6e2e05090f"
+            "commit": "54a484dff9a3f626ea5bc5f9d00f8108bf5b9bb0"
           },
           "engines": {
             "dsh": "=0.3.0-rc.4"
