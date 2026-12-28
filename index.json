@@ -174,8 +174,8 @@
         "zh": "任务委托"
       },
       "description": {
-        "en": "Delegate tasks through a mounted mailbox and collect answers in the originating session. The Host controls permissions.",
-        "zh": "将任务和上下文交给 Mac，完成后通知原会话。执行权限由 Host 控制。需要专用信箱挂载。"
+        "en": "Check Host access, delegate tasks and collect receipts in the original session. File reads and offline checks require explicit Host configuration. Requires mailbox mounts.",
+        "zh": "查看 Mac 授权范围，委托任务并在原会话接收回执。默认仅处理文字，读文件和离线检查由 Host 单独启用。需要专用信箱挂载。"
       },
       "homepage": "https://github.com/masszhou/dsh-agent-mail",
       "repository": {
@@ -184,12 +184,12 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMjU4NTMiLz48cGF0aCBkPSJNMTAgMTloNDR2MjhIMTB6TTEwIDE5bDIyIDE3IDIyLTE3IiBzdHJva2U9IndoaXRlIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=",
       "versions": [
         {
-          "version": "0.5.1",
-          "publishTimestamp": 1798449731,
+          "version": "0.6.0",
+          "publishTimestamp": 1798463092,
           "source": {
             "type": "git",
             "url": "https://github.com/masszhou/dsh-agent-mail.git",
-            "commit": "09684ee825571e5aa453a037babc9ad06240d844"
+            "commit": "4cd6f8ead57269394fa648da6a99bfc79a0492c4"
           },
           "engines": {
             "dsh": "=0.3.0-rc.4"
