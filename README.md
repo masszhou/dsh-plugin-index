@@ -31,7 +31,7 @@
 
 在「发现」更新「任务委托」。保留原有信箱挂载。Mac 端需单独[安装或升级](https://github.com/masszhou/dsh-agent-mail/blob/main/SETUP.md)，并为项目[开通长期授权](https://github.com/masszhou/dsh-agent-mail/blob/main/GRANTS.md)。新信箱默认只处理文字。
 
-在空闲时按提示重启 DSH。新会话只用 `handoff_probe` 查看能力。0.9 至 0.11 系列使用协议 5。日常委托检查 `grants`，无需预设具体任务，`plans` 可以为空。
+在空闲时按提示重启 DSH。新会话使用 `handoff_probe` 查看能力。两端 0.16 使用协议 6，支持双向委托、接手、复核和按原目标继续。Rust 后台需用受信任的源码构建，升级前核对未结窗口和任务。日常委托检查 `grants`，无需预设具体任务，`plans` 可以为空。
 
 Mac 可选用 [Agent Mail 菜单栏](https://github.com/masszhou/dsh-agent-mail/blob/main/macos/README.md)，在本机审阅委托和额外权限、绑定 CLI、查看命令与回收证据。通过索引安装的是 Cell 插件。Mac 授权只在 Host 设置。两端更新到 0.11.0 后，原会话可收到接收、待授权和执行进度。Host Codex 模型与推理强度默认继承本机配置，可在菜单栏全局设置或按项目覆盖。
 
