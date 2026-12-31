@@ -14,7 +14,7 @@ test('each plugin has a single exact Git target matching the release list', () =
   assert.equal(index.plugins.length, pins.length)
   const names = new Set(index.plugins.map(plugin => plugin.name))
   assert.equal(names.size, pins.length)
-  for (const name of ['dsh-zhiliang-style', 'dsh-context', 'dsh-favorite-artifacts', 'dsh-claude-review', 'dsh-session-report', 'dsh-agent-mail']) assert.ok(names.has(name))
+  for (const name of ['dsh-zhiliang-style', 'dsh-context', 'dsh-favorite-artifacts', 'dsh-claude-review', 'dsh-session-report', 'dsh-agent-mail', 'dsh-goals-alignment']) assert.ok(names.has(name))
   for (const [i, plugin] of index.plugins.entries()) {
     const { repository, commit } = pins[i]
     assert.match(commit, /^[a-f0-9]{40}$/)
@@ -52,6 +52,10 @@ test('DSH accepts the index and resolves compatible pinned installs', { skip: !c
     }
     if (plugin.name === 'dsh-session-report') {
       assert.equal(pinnedGitOrigin(spec), 'github.com/masszhou/dsh-session-report#')
+    }
+    if (plugin.name === 'dsh-goals-alignment') {
+      assert.equal(pinnedGitOrigin(spec), 'github.com/masszhou/dsh-goals-alignment#')
+      assert.equal(plugin.title.zh, '目标对齐')
     }
     if (plugin.name === 'dsh-claude-review') {
       assert.equal(pinnedGitOrigin(spec), 'github.com/masszhou/dsh-independent-review#')

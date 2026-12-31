@@ -42,5 +42,9 @@
   {
     "repository": "dsh-agent-mail",
     "commit": "f90519b1295cfbca1c36b72d064ec32060c66695"
+  },
+  {
+    "repository": "dsh-goals-alignment",
+    "commit": "9b16f00e5707bfa37f122a6295018e60a4dcfe1f"
   }
 ]

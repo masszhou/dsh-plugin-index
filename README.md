@@ -10,6 +10,7 @@
 | Claude 独立审阅 | `dsh-claude-review` | [独立审阅的发布分支](https://github.com/masszhou/dsh-independent-review/tree/distribution) |
 | 会话报告 | `dsh-session-report` | [SessionReport 的发布提交](https://github.com/masszhou/dsh-session-report) |
 | 任务委托 | `dsh-agent-mail` | [Agent Mail 的发布提交](https://github.com/masszhou/dsh-agent-mail) |
+| 目标对齐 | `dsh-goals-alignment` | [Goals Alignment 的发布提交](https://github.com/masszhou/dsh-goals-alignment) |
 
 ## 注册和切换
 
@@ -45,6 +46,10 @@ DSH 遇到容器权限边界时，可以把目标交给 Host Codex，在原会�
 
 从旧版 `dsh-session-lifecycle` 本地链接切换时，先结束正在生成的回顾，移除旧插件，再从「发现」安装「会话报告」。保留原回顾目录。详见[归档与模型设置](https://github.com/masszhou/dsh-session-report#自动摘要与归档)。
 
+### 目标对齐
+
+在会话顶部打开 **Goals（目标）**，窄屏下可在「更多」中找到。对照当前会话的原始承诺、目标变更、交付消息和 Agent 复核说明。插件在 Agent 读取目标时提醒复核，不阻止结束、不自动重试、不调用独立审核模型。人工决定和备注只保存在当前浏览器，不修改 DSH 目标状态。详见[报告约定与数据边界](https://github.com/masszhou/dsh-goals-alignment#报告约定)。
+
 ### Claude 独立审阅
 
 - 已注册本索引时直接刷新，选择「Claude 独立审阅」，核对包名 `dsh-claude-review` 和仓库 `masszhou/dsh-independent-review`。首次上架的 2.1.1 适配 DSH `0.2.3-alpha.2`。后续兼容范围以卡片所列版本为准。
@@ -55,7 +60,7 @@ DSH 遇到容器权限边界时，可以把目标交给 Host Codex，在原会�
 
 [releases.json](./releases.json) 记录各插件的发布提交和可选的本地化展示文案。[index.json](./index.json) 由脚本生成，只列每个插件的最新发布版本。DSH 从默认分支读取它。仅推送源码不会触发更新。
 
-1. 先在插件仓库提高版本号、通过测试并推送。Style、SessionReport 和 Agent Mail 使用包含新版插件文件、无需构建脚本的主分支提交。Context、Favorite artifacts 和 Claude 独立审阅使用各自 `distribution` 分支的发布提交。保持仓库、包名和包目录稳定。
+1. 先在插件仓库提高版本号、通过测试并推送。Style、SessionReport、Agent Mail 和 Goals Alignment 使用包含新版插件文件、无需构建脚本的主分支提交。Context、Favorite artifacts 和 Claude 独立审阅使用各自 `distribution` 分支的发布提交。保持仓库、包名和包目录稳定。
 2. 将各插件仓库和本仓库放在同一父目录，确保插件仓库已获取目标提交。把完整 SHA 填入 `releases.json`。
 3. 在本仓库用 Node.js 24 或更新版本执行以下命令，检查差异后一起提交并推送发布清单和索引。
 

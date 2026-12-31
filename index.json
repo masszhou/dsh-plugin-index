@@ -196,6 +196,36 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-goals-alignment",
+      "title": {
+        "en": "Goals alignment",
+        "zh": "目标对齐"
+      },
+      "description": {
+        "en": "Compare DSH goal status, agent assessments and your decisions in one view. Inspect objective changes and review evidence. Reminders are advisory; decisions and notes stay in this browser.",
+        "zh": "在目标看板对照 DSH 状态、Agent 自评和人工审阅，展开查看承诺变更和交付依据。提醒不阻止任务结束，审阅决定和备注仅存于当前浏览器。"
+      },
+      "homepage": "https://github.com/masszhou/dsh-goals-alignment",
+      "repository": {
+        "url": "https://github.com/masszhou/dsh-goals-alignment"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogIDxwYXRoIGQ9Ik0yMiA4YTExIDExIDAgMSAwIDYgNk0xOCAxM2E1IDUgMCAxIDAgNSA1IiBzdHJva2U9IiMzOTc3Y2EiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgPHBhdGggZD0iTTE4IDE4IDI4IDhtLTQgNFY4bDQtM3Y0aDRsLTMgM1oiIHN0cm9rZT0iIzE2ODk3NyIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPg==",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1798684839,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/masszhou/dsh-goals-alignment.git",
+            "commit": "9b16f00e5707bfa37f122a6295018e60a4dcfe1f"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
     }
   ]
 }
