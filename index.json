@@ -184,12 +184,12 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMjU4NTMiLz48cGF0aCBkPSJNMTAgMTloNDR2MjhIMTB6TTEwIDE5bDIyIDE3IDIyLTE3IiBzdHJva2U9IndoaXRlIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=",
       "versions": [
         {
-          "version": "0.17.4",
-          "publishTimestamp": 1798687597,
+          "version": "0.17.5",
+          "publishTimestamp": 1798724509,
           "source": {
             "type": "git",
             "url": "https://github.com/masszhou/dsh-agent-mail.git",
-            "commit": "62a12b783dfc340a967a496e30584ddf49a5801a"
+            "commit": "f47ce0475cc232dffad374a1c1780e7f326ff180"
           },
           "engines": {
             "dsh": "=0.3.0-rc.4"
